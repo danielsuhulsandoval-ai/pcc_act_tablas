@@ -1,0 +1,45 @@
+table{
+    border-collapse: collapse;
+    width: 100%;
+    text-align: center;
+}
+
+h1{
+    text-align: center;
+}
+table,tr,td{
+    border: 2px solid black;
+}
+
+td{
+    width: 10%;
+    height: 50px;
+}
+
+#c1{
+width: 100%;
+}
+#c2{
+    width: 50%;
+}
+#c3{
+    width: 100%;
+    height: 170px;
+}
+p{
+    text-align: center;
+}
+hr{
+    border: 2px solid black;
+}
+
+body { font-size: 16px; }
+
+@media (min-width: 768px) {
+  body { font-size: 18px; }
+}
+#x4{
+    text-align: right;
+}
+
+ 

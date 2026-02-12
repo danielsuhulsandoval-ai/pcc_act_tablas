@@ -1,0 +1,63 @@
+h1{
+    text-align: center;
+}
+table{
+    border: 2px solid black;
+    border-collapse: collapse;
+    width: 100%;
+    height: 50px;
+   margin-left: 0;
+
+}
+
+tr,td{
+    border: 2px solid black;
+text-align: center;
+}
+
+#a1{
+background-color: darkgoldenrod;
+text-align: center;
+}
+
+#a2{
+    background-color: blue;
+    text-align: center;
+}
+#a3{
+    background-color: greenyellow;
+    text-align: center;
+}
+#a4{ background-color: coral;
+    text-align: center;
+    
+}
+#a5{
+    background-color: skyblue;
+    text-align: center;
+}
+#a6{
+    background-color: red;
+    text-align: center;
+}
+#a7{
+    background-color:black ;
+    color: white;
+    text-align: center;
+}
+p{
+    text-align: center;
+}
+hr{
+    border: 2px solid black;
+}
+#x4{
+    text-align: right;
+}
+
+body { font-size: 16px; }
+
+
+@media (min-width: 768px) {
+  body { font-size: 18px; }
+}

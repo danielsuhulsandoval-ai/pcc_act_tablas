@@ -1,0 +1,34 @@
+table{
+    border: 2px solid black;
+    border-collapse: collapse;
+    width: 100%;
+}
+tr,td{
+    border: 2px solid black;
+    width: 200px;
+    height: 50px;
+}
+h1{
+    text-align: center;
+}
+#z2{
+    background-color: black;
+    color: white;
+ 
+}
+p{
+    text-align: center;
+}
+hr{
+    border: 2px solid black;
+}
+#x4{
+    text-align: right;
+}
+
+body { font-size: 16px; }
+
+
+@media (min-width: 768px) {
+  body { font-size: 18px; }
+}

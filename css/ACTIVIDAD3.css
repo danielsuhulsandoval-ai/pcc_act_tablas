@@ -1,0 +1,54 @@
+
+#x4{
+    text-align: right;
+}
+#x1{
+    text-align: center;
+}
+h1{
+    text-align: center;
+}
+p{
+    text-align: center;
+}
+hr{
+    border: 2px solid black;
+}
+
+body { font-size: 16px; }
+
+@media (min-width: 768px) {
+  body { font-size: 18px; }
+}
+#x4{
+    text-align: right;
+}
+
+table{
+    border-collapse: collapse;
+    border: 2px solid black;
+    width: 100%;
+}
+
+thead,tr,th{
+    border: 2px solid black;
+    background-color: brown;
+    color: white;
+}
+tbody,tr,td{
+    border: 2px solid black;
+    background-color: white;
+    color: black;
+}
+p{
+    text-align: left;
+}
+
+ #negro {
+    color: black;
+    font-weight: bold; 
+  }
+
+  #rojo {
+    color: red;
+  }
